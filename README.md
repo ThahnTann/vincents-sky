@@ -3,7 +3,7 @@
 <a href="https://vincentsky.demsao.workers.dev/?lang=en">
   <picture>
     <source media="(max-width: 640px)" srcset="images/cover-en-narrow.avif">
-    <img src="images/cover-en.avif" width="100%" alt="The night town of Vincent’s Sky, with the gallery of framed paintings moving below">
+    <img src="images/cover-en.avif" width="100%" alt="A brush paints a sketch of The Starry Night into colour, with the gallery of framed paintings moving below">
   </picture>
 </a>
 
