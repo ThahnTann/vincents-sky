@@ -3,7 +3,7 @@
 <a href="https://vincentsky.demsao.workers.dev/?lang=vi">
   <picture>
     <source media="(max-width: 640px)" srcset="images/cover-vi-narrow.avif">
-    <img src="images/cover-vi.avif" width="100%" alt="Cây cọ tô màu trang ký hoạ Đêm đầy sao, bên dưới là kho tranh khung vàng đang chuyển động">
+    <img src="images/cover-vi.avif" width="100%" alt="Kính lúp lướt trên bức Hoa hạnh nhân ở trang xem tranh, bên dưới là kho tranh khung vàng đang chuyển động">
   </picture>
 </a>
 
